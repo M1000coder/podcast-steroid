@@ -1,0 +1,202 @@
+[
+ {
+  "name": "Episode file size",
+  "unit": "MB",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 42.0
+   },
+   {
+    "label": "Bitrate (kbps)",
+    "default": 128.0
+   }
+  ],
+  "expr": "a*60*b/8/1000"
+ },
+ {
+  "name": "Upload time",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "File size (MB)",
+    "default": 40.0
+   },
+   {
+    "label": "Upload speed (Mbps)",
+    "default": 20.0
+   }
+  ],
+  "expr": "a*8/b/60"
+ },
+ {
+  "name": "Storage per year",
+  "unit": "GB/year",
+  "fields": [
+   {
+    "label": "Episodes per year",
+    "default": 52.0
+   },
+   {
+    "label": "File size (MB)",
+    "default": 40.0
+   },
+   {
+    "label": "Backup copies",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b*c/1000"
+ },
+ {
+  "name": "Sponsorship revenue",
+  "unit": "\u20ac/episode",
+  "fields": [
+   {
+    "label": "Downloads per episode",
+    "default": 8000.0
+   },
+   {
+    "label": "CPM (\u20ac)",
+    "default": 25.0
+   },
+   {
+    "label": "Ad slots",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/1000*b*c"
+ },
+ {
+  "name": "Monthly ad revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Episodes per month",
+    "default": 4.0
+   },
+   {
+    "label": "Revenue per episode (\u20ac)",
+    "default": 400.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Audience growth projection",
+  "unit": "downloads",
+  "fields": [
+   {
+    "label": "Downloads now",
+    "default": 8000.0
+   },
+   {
+    "label": "Monthly growth (%)",
+    "default": 6.0
+   },
+   {
+    "label": "Months",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*(1+b/100)**c"
+ },
+ {
+  "name": "Completion rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Average listen (min)",
+    "default": 31.0
+   },
+   {
+    "label": "Episode length (min)",
+    "default": 42.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Production hours per episode",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Recording (h)",
+    "default": 1.2
+   },
+   {
+    "label": "Editing (h)",
+    "default": 2.5
+   },
+   {
+    "label": "Admin (h)",
+    "default": 0.8
+   }
+  ],
+  "expr": "a+b+c"
+ },
+ {
+  "name": "Transcript word count",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 42.0
+   },
+   {
+    "label": "Words per minute",
+    "default": 145.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Bitrate for target size",
+  "unit": "kbps",
+  "fields": [
+   {
+    "label": "Target size (MB)",
+    "default": 30.0
+   },
+   {
+    "label": "Minutes",
+    "default": 42.0
+   }
+  ],
+  "expr": "a*8*1000/(b*60)"
+ },
+ {
+  "name": "Break-even downloads",
+  "unit": "downloads",
+  "fields": [
+   {
+    "label": "Episode costs (\u20ac)",
+    "default": 180.0
+   },
+   {
+    "label": "CPM (\u20ac)",
+    "default": 25.0
+   },
+   {
+    "label": "Ad slots",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/(b/1000*c)"
+ },
+ {
+  "name": "Listener hours per episode",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Downloads",
+    "default": 8000.0
+   },
+   {
+    "label": "Average listen (min)",
+    "default": 31.0
+   }
+  ],
+  "expr": "a*b/60"
+ }
+]
